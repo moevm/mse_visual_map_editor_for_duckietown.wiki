@@ -1,4 +1,6 @@
-# Welcome to the mse_visual_map_editor_for_duckietown wiki!
+Welcome to the mse_visual_map_editor_for_duckietown wiki!
+
+
 Visual_map_editor_for_duckietown - приложение, предназначенное для редактирования карт симулятора duckietown.
 ## Документация
 * [Запуск приложения](https://github.com/moevm/mse_visual_map_editor_for_duckietown/blob/master/README.md)
