@@ -8,7 +8,7 @@ Supported languages:
 ## Switching languages
 The required language is specified using an argument when starting the application (*default: English language*)
 ```bash
-python3.5 main.py ru
+python3 main.py ru
 ```
 - UI translation: Directory `resources/lang/qm` should contain the file of the corresponding translation. (Filename format: `lang_<language_code>.qm`, <language_code>: `en`, `it`, `fr`, `ru`)
   - If qm-file does not exist, app use default language (English).
